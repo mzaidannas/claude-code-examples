@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__acp__Write",
+      "mcp__acp__Edit",
+      "mcp__claude-in-chrome__tabs_context_mcp",
+      "mcp__claude-in-chrome__tabs_create_mcp",
+      "mcp__claude-in-chrome__navigate",
+      "mcp__claude-in-chrome__read_page",
+      "mcp__claude-in-chrome__find",
+      "mcp__claude-in-chrome__get_page_text",
+      "mcp__claude-in-chrome__computer",
+      "Bash(python .claude/skills/config-steps-extraction/scripts/validate_config.py:*)",
+      "Bash(source .venv/bin/activate)",
+      "Bash(python -c \":*)",
+      "Bash(python .claude/skills/config-steps-extraction/scripts/validate_config_e2e.py --config .claude/skills/config-steps-extraction/scripts/_test_config.json --url \"https://www.s-polytec.de/pvc-hart-grau.html\" --length 1000 --width 800 --thickness 3 --quantity 1 --country de --category square_meter_price)",
+      "WebFetch(domain:kunststoffplattenonline.de)"
+    ]
+  }
+}
